@@ -1,0 +1,11 @@
+frontend:
+  image: hospital-frontend:1.0
+  replicas: 1
+  containerPort: 80
+  servicePort: 80
+
+backend:
+  image: hospital-backend:1.0
+  replicas: 1
+  containerPort: 8080
+  servicePort: 8080
